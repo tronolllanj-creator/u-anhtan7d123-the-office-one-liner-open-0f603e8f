@@ -1,8 +1,8 @@
-// Competition: Makefun (office one-liner)
-import { writeFileSync } from 'node:fs';
-import { join } from 'node:path';
+// Competition: MAKEFUN Entry
+import { writeFileSync } from 'node:fs'
+import { join } from 'node:path'
 
-const joke = "Karen CC'd my manager on an email asking where the paperclips went, which is her way of saying she found a hobby.";
 const dir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+const joke = "I watched Dave open a spreadsheet named Final_v12_ACTUAL_this_time.xlsx and age five years in a single keystroke.";
 
 writeFileSync(join(dir, 'entry.txt'), joke, 'utf8');
